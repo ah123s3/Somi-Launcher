@@ -1,0 +1,10 @@
+{
+  "Product": "Launcher",
+  "Channel": "main",
+  "Version": "1.5.0",
+  "Tag": "v1.5.0",
+  "Sha256": "26DC57A9CDF79B911E8DD4D800618EA9E87E2A85ECFF06A47702596479EE3B9B",
+  "RequiredBridgeVersion": "",
+  "Notes": "",
+  "Signature": "9TfGRJwLJktZzwLTCbJhVSGPzVLGaF4zesCSw1NZv/P1uNZK1HIcQIpkgcaEhqg+DwmRp/zNVZi/Nnr8pCD7GQ=="
+}
