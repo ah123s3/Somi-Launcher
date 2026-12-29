@@ -1,10 +1,12 @@
 {
   "Product": "Launcher",
   "Channel": "main",
-  "Version": "1.5.0",
-  "Tag": "v1.5.0",
-  "Sha256": "26DC57A9CDF79B911E8DD4D800618EA9E87E2A85ECFF06A47702596479EE3B9B",
+  "Version": "1.6.0",
+  "Tag": "v1.6.0",
+  "Sha256": "9C5BD70ECAF6870FF68A36D7A3E2063B9AACD5B75F013968FB29C6FC9967538A",
   "RequiredBridgeVersion": "",
   "Notes": "",
-  "Signature": "9TfGRJwLJktZzwLTCbJhVSGPzVLGaF4zesCSw1NZv/P1uNZK1HIcQIpkgcaEhqg+DwmRp/zNVZi/Nnr8pCD7GQ=="
+  "Signature": "UXVS1fydoSvXos/8/iaY1je\u002BuYcJETt0qFRV2IN0I27bUMnKZQZt482uNTsBMqLOsoaOGTJdtweXA3VeBUSOMQ==",
+  "Revision": 27235,
+  "RevisionSignature": "HCmDUhI6xMSosoxhOikP3WCElfW3AqpIlFPqDUwCNgJY\u002ByCsNH2O2kxOoHPxuwXDe4/131n2aDJJicoAOphg/Q=="
 }
