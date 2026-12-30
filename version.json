@@ -1,14 +1,14 @@
 {
   "Product": "Launcher",
   "Channel": "beta",
-  "Version": "1.7.0-beta.4",
-  "Tag": "v1.7.0-beta.4",
-  "Sha256": "84F372172FFCD30A5802EE4E3D5ABEDFAA993145DF7ACBE880A5255298C90C9E",
+  "Version": "1.7.0-beta.5",
+  "Tag": "v1.7.0-beta.5",
+  "Sha256": "3279A6EF56458BE212B213A0E367CA60B3A680985DEFE287ECCCB45CDB314B82",
   "RequiredBridgeVersion": "",
   "Notes": "",
-  "Signature": "Wgik4/bSH6hkDCsCzI1kxmT5WE9KnCa\u002BlMqOPdrRaZvXCP7dpJo3HpERu/zl7\u002Bm0Vu9yn8A1GHkupxCQfTWhDg==",
-  "Revision": 3816,
-  "RevisionSignature": "mcv39r1tmG701q3wkx\u002BnjHi9dHxtS4Y03BeWDl2hf7pdNuL1XcCgYiYm8NJ74I/qeSotxs7i9GT3booliv85Ag==",
-  "NotesBase64": "7LaU6rCADQotIOydtOuvuOyngCDsg4HshLjrs7TquLDsl5DshJwg64uk66W4IOydtOuvuOyngCDrs7wg7IiYIOyeiOuPhOuhnSDstpTqsIANCi0g7L2U65Oc6rCAIOyXhuuKlCDsmIHsg4HtjIzsnbzsnZgg7Luk67KEIOydtOuvuOyngCDsg53shLHquLDriqUg7LaU6rCADQotIOumrOuEpOydtOuouCDsg4HsnITtj7TrjZTrpbwg6rO17Jyg7ZWY64qUIOyYgeyDgSDtjIzsnbzsnZgg7J6Q64\u002BZIO2PtOuNlCDsg53shLEg6riw64qlIOy2lOqwgA0K67OA6rK9DQotIOydtOuvuOyngCDrr7jrpqzrs7TquLAg7IiY7KCV",
-  "NotesSignature": "8Krdv3lZhEhPLdxfbgBEb3XyWFB7xMZhIaXdZIjr4R\u002BrBYL4wFOIatUc7qaZfqs2IctbtFPIvSv8vbPrldv1Eg=="
+  "Signature": "Odc2TRvTpgX23s5zsnXnUQqIFOhz1GTQMU5BxMu2/WirMKt1FFweXbFhu8fOK4SqHJIgYb5sVTmmzEQXY79bAg==",
+  "Revision": 4944,
+  "RevisionSignature": "xF0ylpuUDZLRM07zBjOlkDtB/b\u002BXmCQa0bNNMhUss9qo6QcVITRGc7ros30WsJ99OyRmT6SJilAe8mn5\u002BaQg0w==",
+  "NotesBase64": "7LaU6rCADQotIOydtOuvuOyngCDsg4HshLjrs7TquLDsl5DshJwg64uk66W4IOydtOuvuOyngCDrs7wg7IiYIOyeiOuPhOuhnSDstpTqsIANCi0g7L2U65Oc6rCAIOyXhuuKlCDsmIHsg4HtjIzsnbzsnZgg7Luk67KEIOydtOuvuOyngCDsg53shLHquLDriqUg7LaU6rCADQotIOumrOuEpOydtOuouCDsg4HsnITtj7TrjZTrpbwg6rO17Jyg7ZWY64qUIOyYgeyDgSDtjIzsnbzsnZgg7J6Q64\u002BZIO2PtOuNlCDsg53shLEg6riw64qlIOy2lOqwgA0K67OA6rK9DQotIOydtOuvuOyngCDrr7jrpqzrs7TquLAg7IiY7KCVDQotIOumrOuEpOydtOuouCDrsoTqt7gg7IiY7KCV",
+  "NotesSignature": "j1kq9IwMXTt9/C8wwMaVqHhLg8r\u002BoW\u002BtZFfV1xhpBz1wYsMEouaMDzx8kKzR5bJVQbiccFqnp0ef6iqnSeCb4A=="
 }
