@@ -1,14 +1,14 @@
 {
   "Product": "Launcher",
   "Channel": "alpha",
-  "Version": "1.7.0-alpha.16",
-  "Tag": "v1.7.0-alpha.16",
-  "Sha256": "E9A96B13613ACB3A37130128BBF92DD960A4C061A8DEC51B3784EA03064EDD54",
+  "Version": "1.7.0-alpha.17",
+  "Tag": "v1.7.0-alpha.17",
+  "Sha256": "ECCAD4BDE852D0E70E0C1E313FFD1DAD0D847A1CE124B926B8B2D2EB01421A15",
   "RequiredBridgeVersion": "",
   "Notes": "",
-  "Signature": "K31p4bABmkZEbob1H7nny/DJ9G9UbsP0A4kDrxKAuHcrJ2CvQryfxbYSe\u002BlGtdRXU1LhjCPAsNIHCmLiL/C1BQ==",
-  "Revision": 24163,
-  "RevisionSignature": "hMD3OJyYYz7zhkGoIlCfn2m51bAJhgHx1MbDxnfT0XNc3NPDvcC3WJvAvBwiGN8djszQeKgdqadjvMmmUKUJ1w==",
+  "Signature": "X1oQR8OKOSQ0ZYR87QPDe9aUZiOtHc2Jx6iixeK/6KOCDE67Kf\u002BeP3ehysTBh\u002Bmo/AiKbaiTTgHg\u002Bx7evTKb4w==",
+  "Revision": 24318,
+  "RevisionSignature": "9tUBMdYBs1CzzGvxWxnhPJe2SloLxZE8gmGe2Pooq97n5QEjszYkWv5Wc69fPvbPULOTy9iYLoRwep7BMMJbPg==",
   "NotesBase64": "",
   "NotesSignature": ""
 }
